@@ -14,7 +14,7 @@
 
 - 📫 How to reach me **samadhisamarasekara321@gmail.com**
 
-- ⚡ Fun fact **I enjoy learning new technologies and building reliable, data-driven solutions**
+- ⚡ **I enjoy learning new technologies and building reliable, data-driven solutions**
 
 - </td>
 
